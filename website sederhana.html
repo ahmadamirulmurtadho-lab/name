@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama Anda - Portofolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            color: #666;
+            font-size: 1.2em;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        .about-text {
+            font-size: 1.1em;
+            color: #555;
+        }
+        
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .skill-item {
+            background: #f0f4ff;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            border: 1px solid #667eea;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .contact-item {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        .contact-item strong {
+            color: #667eea;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .skills {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nama Anda</h1>
+            <p>Web Developer & Designer dari Jakarta</p>
+        </header>
+        
+        <div class="section">
+            <h2>👋 Tentang Saya</h2>
+            <p class="about-text">
+                Halo! Saya adalah seorang pengembang web yang bersemangat membuat website 
+                yang menarik dan fungsional. Saya berasal dari Jakarta dan memiliki pengalaman 
+                dalam membangun website sederhana hingga kompleks. Saya selalu ingin belajar 
+                teknologi terbaru dan menciptakan pengalaman digital yang baik untuk pengguna.
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2>🛠️ Keahlian</h2>
+            <div class="skills">
+                <div class="skill-item">HTML & CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">WordPress</div>
+                <div class="skill-item">UI Design</div>
+                <div class="skill-item">Responsive Design</div>
+                <div class="skill-item">AI Tools</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📧 Kontak</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>📍 Lokasi:</strong><br>
+                    Jakarta, Indonesia
+                </div>
+                <div class="contact-item">
+                    <strong>📱 Email:</strong><br>
+                    nama@email.com
+                </div>
+                <div class="contact-item">
+                    <strong>🔗 Sosial Media:</strong><br>
+                    Instagram / Twitter
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p> © 2026 Nama Anda - Dibuat dengan ❤️ di Jakarta</p>
+        </footer>
+    </div>
+</body>
+</html>
